@@ -1,0 +1,172 @@
+.heroSection {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 120px;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  will-change: transform;
+}
+
+/* Animated background image layer */
+.heroSection::after {
+  content: '';
+  position: absolute;
+  inset: -10%; /* extra space for smooth zooming */
+  background-image: url('/image for home page.jpeg');
+  background-size: cover;
+  background-position: center center;
+  z-index: 1;
+  animation: slowZoomPan 25s ease-in-out infinite alternate;
+  will-change: transform;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+@keyframes slowZoomPan {
+  0% { transform: scale(1) translate(0, 0) translateZ(0); }
+  100% { transform: scale(1.08) translate(-1%, 1%) translateZ(0); }
+}
+
+/* Dark navy overlay so text stays readable over the photo */
+.heroSection::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  /* Lighter overlay to let the photo's colors through, but still maintain readability */
+  background: linear-gradient(
+    135deg,
+    rgba(13, 27, 110, 0.55) 0%,
+    rgba(21, 101, 192, 0.40) 50%,
+    rgba(41, 182, 246, 0.25) 100%
+  );
+  z-index: 2;
+  pointer-events: none;
+}
+
+.heroContainer {
+  position: relative;
+  z-index: 10;
+}
+
+.heroIconBox {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 30px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.heroTitle {
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.heroSubtitle {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 24px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.heroText {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+}
+
+.heroCtas {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.heroCtas button {
+  padding: 18px 36px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+  position: relative;
+  overflow: hidden;
+  min-width: 160px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.ctaPrimary {
+  background: linear-gradient(135deg, var(--primary-mid) 0%, var(--accent) 100%);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+}
+
+.ctaPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-mid) 100%);
+}
+
+.ctaPrimary:active {
+  transform: translateY(0px);
+  box-shadow: 0 2px 10px rgba(59, 130, 246, 0.3);
+}
+
+.ctaSecondary {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.ctaSecondary:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.6);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.ctaSecondary:active {
+  transform: translateY(0px);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 2.8rem;
+  }
+  .heroSubtitle {
+    font-size: 1.5rem;
+  }
+  .heroCtas {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    gap: 16px;
+  }
+  .heroCtas button {
+    padding: 16px 32px;
+    font-size: 1rem;
+    min-width: 100%;
+  }
+  .heroSection {
+    padding-top: 100px;
+  }
+}

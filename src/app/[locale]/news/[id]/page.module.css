@@ -1,0 +1,236 @@
+.pageHeader {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-mid) 100%);
+  color: white;
+  padding: 140px 20px 60px;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.backLink:hover {
+  color: white;
+  transform: translateX(-4px);
+}
+
+[dir="rtl"] .backLink:hover {
+  transform: translateX(4px);
+}
+
+.date {
+  display: inline-block;
+  padding: 6px 12px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.pageHeader h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: white;
+  max-width: 900px;
+}
+
+.newsArticle {
+  padding: 80px 20px;
+  background: var(--background);
+}
+
+.imageSection {
+  margin-bottom: 60px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.mainImage {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.contentSection {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.articleMeta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.metaDate {
+  color: var(--primary-mid);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.metaDivider {
+  color: var(--text-muted);
+}
+
+.metaCategory {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.articleBody {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-body);
+}
+
+.lead {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--text-main);
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.articleBody h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-top: 48px;
+  margin-bottom: 20px;
+}
+
+.articleBody p {
+  margin-bottom: 24px;
+}
+
+.highlightsList {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0;
+}
+
+.highlightsList li {
+  padding: 16px 20px;
+  background: white;
+  border-left: 4px solid var(--primary-mid);
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-soft);
+}
+
+[dir="rtl"] .highlightsList li {
+  border-left: none;
+  border-right: 4px solid var(--primary-mid);
+}
+
+.quote {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(14, 165, 233, 0.1));
+  border-left: 4px solid var(--accent);
+  padding: 32px;
+  margin: 40px 0;
+  border-radius: 12px;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--primary);
+}
+
+[dir="rtl"] .quote {
+  border-left: none;
+  border-right: 4px solid var(--accent);
+}
+
+.shareSection {
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 2px solid #e2e8f0;
+}
+
+.shareSection h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+
+.shareButtons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.shareBtn {
+  padding: 10px 20px;
+  background: white;
+  border: 2px solid var(--primary-mid);
+  color: var(--primary-mid);
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.shareBtn:hover {
+  background: var(--primary-mid);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.ctaSection {
+  text-align: center;
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 2px solid #e2e8f0;
+}
+
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, var(--primary-mid), var(--accent));
+  color: white;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+}
+
+.backButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+}
+
+@media (max-width: 768px) {
+  .pageHeader h1 {
+    font-size: 2rem;
+  }
+  
+  .mainImage {
+    height: 300px;
+  }
+  
+  .articleBody {
+    font-size: 1rem;
+  }
+  
+  .lead {
+    font-size: 1.1rem;
+  }
+}

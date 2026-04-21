@@ -1,0 +1,163 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(30, 58, 138, 0.08);
+  z-index: 1000;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform, box-shadow;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+.header.sticky {
+  height: 70px;
+  box-shadow: 0 4px 20px rgba(30, 58, 138, 0.12);
+  border-bottom-color: rgba(14, 165, 233, 0.15);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 40px;
+}
+
+.logoSection {
+  flex-shrink: 0;
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logoLink:hover {
+  transform: scale(1.05);
+}
+
+.logoImg {
+  height: 55px;
+  width: auto;
+  object-fit: contain;
+  will-change: transform;
+}
+
+.navMenu {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+}
+
+.navMenu a {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-body);
+  transition: all 0.2s ease;
+  position: relative;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  will-change: color, background;
+}
+
+.navMenu a:hover {
+  color: var(--primary-mid);
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.navMenu a.active {
+  color: var(--primary-mid);
+  background: rgba(59, 130, 246, 0.12);
+  font-weight: 700;
+}
+
+.navMenu a::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 16px;
+  right: 16px;
+  height: 2px;
+  background: var(--primary-mid);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+
+.navMenu a.active::after,
+.navMenu a:hover::after {
+  transform: scaleX(1);
+}
+
+[dir="rtl"] .navMenu a::after {
+  left: 16px;
+  right: 16px;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.langSwitch {
+  padding: 8px 20px;
+  border: 2px solid var(--primary-mid);
+  border-radius: 8px;
+  color: var(--primary-mid);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+  background: transparent;
+  will-change: background, color, transform;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 50px;
+}
+
+.langSwitch:hover {
+  background: var(--primary-mid);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.25);
+}
+
+@media (max-width: 1024px) {
+  .navMenu {
+    gap: 4px;
+  }
+  
+  .navMenu a {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navMenu {
+    display: none;
+  }
+  
+  .headerContainer {
+    justify-content: space-between;
+  }
+}
+

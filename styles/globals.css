@@ -1,0 +1,108 @@
+/* globals.css */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* ── Brand colors extracted from Ajwah logo ── */
+  --primary:        #1e3a8a;   /* Deep blue from logo - main headings, dark elements  */
+  --primary-mid:    #3b82f6;   /* Royal blue from logo – buttons, interactive elements */
+  --secondary:      #60a5fa;   /* Light blue – secondary accents             */
+  --accent:         #0ea5e9;   /* Sky blue from logo – tagline banner, highlights    */
+
+  /* ── UI colors ── */
+  --background:     #f8fafc;   /* Clean light background          */
+  --surface:        #FFFFFF;
+  --text-main:      #1e3a8a;   /* Headings inherit navy brand                */
+  --text-body:      #334155;   /* Body text – readable dark slate            */
+  --text-muted:     #64748b;
+
+  /* ── Shadows & shape ── */
+  --shadow-soft:    0 10px 30px rgba(30, 58, 138, 0.10);
+  --shadow-md:      0 4px 24px rgba(30, 58, 138, 0.15);
+  --radius-lg:      24px;
+  --radius-md:      16px;
+  --transition:     all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  font-family: 'Cairo', sans-serif;
+  background-color: var(--background);
+  color: var(--text-body);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+section {
+  padding: 80px 20px;
+  will-change: transform;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--primary);
+  line-height: 1.4;
+  text-align: start;
+  font-display: swap;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 1.1rem;
+  text-align: start;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Performance optimizations */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 15px;
+  }
+  p {
+    font-size: 1rem;
+  }
+}

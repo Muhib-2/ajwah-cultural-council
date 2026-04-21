@@ -1,0 +1,131 @@
+.previewSection {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.bgLight {
+  background-color: var(--background);
+}
+
+.previewContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.previewDescription {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+  line-height: 1.8;
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: 14px 32px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition);
+  cursor: pointer;
+  border: none;
+}
+
+.ctaButton:hover {
+  background: #1565c0;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(13, 27, 110, 0.3);
+}
+
+.outline {
+  background: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+.outline:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.previewGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.previewCard {
+  background: #fff;
+  padding: 40px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.previewCard h3 {
+  color: var(--primary);
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.previewCard p {
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.textLink {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.textLink:hover {
+  color: var(--primary);
+}
+
+.ctaSection {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, rgba(31, 78, 121, 0.05) 0%, rgba(46, 168, 161, 0.1) 100%);
+  text-align: center;
+}
+
+.ctaTitle {
+  font-size: 2.2rem;
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+.ctaSubtitle {
+  color: #555;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .previewGrid {
+    grid-template-columns: 1fr;
+  }
+  .ctaButtons {
+    flex-direction: column;
+    align-items: center;
+  }
+  .ctaButton {
+    width: 100%;
+    max-width: 300px;
+  }
+}

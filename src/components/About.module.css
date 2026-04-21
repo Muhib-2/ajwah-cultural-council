@@ -1,0 +1,102 @@
+.aboutSection {
+  background-color: var(--white);
+  padding: 80px 0;
+}
+
+.aboutContainer {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.aboutImageWrapper {
+  position: relative;
+}
+
+.aboutImage {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  object-fit: cover;
+  height: 500px;
+}
+
+.sectionSubtitle {
+  color: #29b6f6;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  display: block;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.aboutDescription {
+  margin-bottom: 20px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.aboutStats {
+  display: flex;
+  gap: 40px;
+  margin: 30px 0;
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.statNumber {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.statLabel {
+  color: var(--secondary);
+  font-weight: 600;
+}
+
+.aboutCta {
+  padding: 14px 32px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: var(--transition);
+  cursor: pointer;
+  border: none;
+}
+
+.aboutCta:hover {
+  background: #1565c0;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(13, 27, 110, 0.3);
+}
+
+@media (max-width: 992px) {
+  .aboutContainer {
+    grid-template-columns: 1fr;
+  }
+  .aboutImage {
+    height: 400px;
+  }
+  .aboutTextContent {
+    order: 1;
+  }
+  .aboutImageWrapper {
+    order: 2;
+  }
+}

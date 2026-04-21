@@ -1,0 +1,47 @@
+.sectionCardWrapper {
+  padding: 80px 20px;
+}
+
+.sectionCardContent {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.sectionCardIcon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  background: rgba(41, 182, 246, 0.12);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #29b6f6;
+}
+
+.sectionCardTitle {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: var(--primary);
+}
+
+.sectionCardBody {
+  background: #fff;
+  padding: 40px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  font-size: 1.15rem;
+  color: #444;
+  line-height: 1.8;
+  border: 1px solid #f0f0f0;
+}
+
+@media (max-width: 768px) {
+  .sectionCardBody {
+    padding: 30px 20px;
+  }
+  .sectionCardTitle {
+    font-size: 1.8rem;
+  }
+}

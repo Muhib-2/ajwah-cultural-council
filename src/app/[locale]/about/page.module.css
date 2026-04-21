@@ -1,0 +1,17 @@
+.pageHeader {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  color: white;
+  text-align: center;
+  padding: 150px 20px 80px;
+}
+
+.pageHeader h1 {
+  font-size: 3rem;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.pageHeader p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
