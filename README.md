@@ -1,51 +1,74 @@
-# Ajwah Cultural Council (مجلس أجوه الثقافي)
+# Ajwah Cultural Council Website
 
-A modern, premium, fully responsive front-end website created for the **Ajwah Cultural Council**. Built entirely with modern web technologies, adopting a scalable **multi-page architecture** and an authentic Right-To-Left (RTL) Arabic User Interface.
+Hey! This is the official website for the Ajwah Cultural Council (مجلس أجوه الثقافي). It's a bilingual website that works in both English and Arabic with full RTL support.
 
-## Technologies Used
-- **Next.js 15+ (Pages Router)**
-- **React.js 19**
-- **Vanilla CSS (CSS Modules / Global Styles)** (No Tailwind CSS)
-- **Framer Motion** (For smooth scrolling and entrance animations)
-- **Lucide React** (For modern iconography)
+## What's This About?
 
-## Project Structure
-The website follows a structured multi-page architecture:
-- `/` - **Home Page**: A welcoming hub containing the main Hero section, short text previews of the council's vision/objectives, and a clear Call-to-Action.
-- `/about` - **About Page**: Contains the comprehensive, detailed organizational data (Vision, Mission, Affiliation, and Geographical Scope).
-- `/news` - **News Page**: A modern grid-based articles page detailing the latest events, announcements, and coverage for the council.
-- `/contact` - **Contact Page**: A premium dark-themed form and location display utilizing the council's modern color identity.
+The Ajwah Cultural Council is a youth organization focused on education, culture, and empowering young people in the Ajwah region. This website showcases our work, news, team, and how to get in touch with us.
 
-## Local Development
+## Built With
 
-### 1. Installation
-Install the required dependencies:
+- Next.js 15 (React framework)
+- React 19
+- CSS Modules for styling
+- next-intl for translations (English/Arabic)
+
+## Getting Started
+
+First, install everything:
 ```bash
 npm install
 ```
 
-### 2. Running the Development Server
-Start the local Next.js server on the default port:
+Then run the development server:
 ```bash
 npm run dev
 ```
-Open **http://localhost:3000** in your browser to view the application.
 
-### 3. Production Build
-To create an optimized production build, run:
+Open [http://localhost:3000](http://localhost:3000) in your browser and you're good to go!
+
+## What's Inside?
+
+- **Home** - Main landing page with hero section and overview
+- **About** - Who we are, our vision and mission
+- **Our Work** - Projects and initiatives we've done
+- **Our Talent** - Meet our team members
+- **News** - Latest updates and events
+- **Contact** - Get in touch with us
+- **Admin Panel** - Content management (at `/admin`)
+
+## Features
+
+- Fully bilingual (English & Arabic)
+- RTL support for Arabic
+- Responsive design (works on mobile, tablet, desktop)
+- Admin panel to edit content
+- Auto-translation feature in admin
+- Modern, clean design
+
+## Admin Panel
+
+Go to `/admin` to edit website content. You can:
+- Edit all sections in both languages
+- Add/edit/delete news items
+- Add/edit/delete team members
+- Upload images
+- Use auto-translate buttons
+
+## Deployment
+
+To build for production:
 ```bash
 npm run build
+npm start
 ```
 
-## Design Specifications
-- **Brand Colors**: 
-  - Primary: `#1F4E79` (Deep Blue)
-  - Secondary: `#6FA8C9` (Soft Blue)
-  - Accent: `#2EA8A1` (Teal)
-  - Background: `#F4F7FB` (Light Grey/Off-White)
-  - Dark Modern Overlay (Contact/Footer): `#0F2C47` to `#17576E`
-- **Typography**: The interface utilizes the professional Google Font **"Cairo"**, specifically tailored for clean Arabic web design.
-- **Aesthetics**: Uses premium design principles including soft shadows (`0 10px 30px rgba(0, 0, 0, 0.08)`), rounded components (24px radius), and smooth micro-animations on hover states.
+You can deploy this on Vercel, Netlify, or any hosting that supports Next.js.
 
-## Rights & Ownership
+## License
+
 © 2026 Ajwah Cultural Council. All rights reserved.
+
+---
+
+Made with ❤️ for the Ajwah community
