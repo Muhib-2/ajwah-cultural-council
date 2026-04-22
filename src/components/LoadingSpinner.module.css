@@ -1,0 +1,94 @@
+/* ═══════════════════════════════════════════════════════════════
+   MODERN LOADING SPINNER
+   ═══════════════════════════════════════════════════════════════ */
+
+.spinner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.small {
+  width: 40px;
+  height: 40px;
+}
+
+.medium {
+  width: 80px;
+  height: 80px;
+}
+
+.large {
+  width: 120px;
+  height: 120px;
+}
+
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid transparent;
+}
+
+.small .ring {
+  width: 40px;
+  height: 40px;
+}
+
+.medium .ring {
+  width: 80px;
+  height: 80px;
+}
+
+.large .ring {
+  width: 120px;
+  height: 120px;
+}
+
+.ring:nth-child(1) {
+  border-top: 2px solid #3b82f6;
+  border-right: 2px solid #3b82f6;
+}
+
+.ring:nth-child(2) {
+  border-bottom: 2px solid #10b981;
+  border-left: 2px solid #10b981;
+  width: 90%;
+  height: 90%;
+}
+
+.ring:nth-child(3) {
+  border-top: 2px solid #f59e0b;
+  border-right: 2px solid #f59e0b;
+  width: 80%;
+  height: 80%;
+}
+
+.center {
+  position: absolute;
+  width: 60%;
+  height: 60%;
+  background: linear-gradient(135deg, #1e293b, #334155);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 
+    0 4px 20px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #f8fafc;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.small .logo {
+  font-size: 0.6rem;
+}
+
+.large .logo {
+  font-size: 1rem;
+}

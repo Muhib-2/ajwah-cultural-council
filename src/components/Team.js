@@ -4,12 +4,14 @@ import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
 import styles from './Team.module.css';
 
-// Placeholder images for team members, using Unsplash professional portraits
+// Placeholder images for team members, using professional portraits
 const placeholderImages = [
-  'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=500&q=80', // Man professional
-  'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80', // Man professional 2
-  'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80', // Woman professional
-  'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=500&q=80', // Man professional 3
+  'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=500&q=80', // Dr. Ammar Mohammed Qaid - Vice Chairman
+  'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=500&q=80', // Mansour Mohammed Ali - Secretary
+  'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80', // Eng. Abdullatif Qaid Rashid - Secretary
+  'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=500&q=80', // Dr. Mohammed Naji Al-Adhini - Member
+  'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=500&q=80', // Executive Director
+  'https://images.unsplash.com/photo-1566492031773-4f4e44671d66?auto=format&fit=crop&w=500&q=80', // Dr. Abdulrahman Ahmed Saleh - Financial Officer
 ];
 
 const containerVariants = {
@@ -39,7 +41,7 @@ export default function Team() {
   const t = useTranslations('Team');
 
   // Generate team data from translation keys
-  const teamMembers = [1, 2, 3, 4].map((id, index) => ({
+  const teamMembers = [1, 2, 3, 4, 5, 6].map((id, index) => ({
     id,
     name: t(`member_${id}_name`),
     role: t(`member_${id}_role`),

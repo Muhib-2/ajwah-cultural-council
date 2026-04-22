@@ -4,7 +4,8 @@ import Vision from '@/components/Vision';
 import Mission from '@/components/Mission';
 import Affiliation from '@/components/Affiliation';
 import GeographicalScope from '@/components/GeographicalScope';
-import Team from '@/components/Team';
+import Team3D from '@/components/Team3D';
+// import OrganizationalChart from '@/components/OrganizationalChart';
 import styles from './page.module.css';
 
 export default async function AboutPage() {
@@ -16,7 +17,8 @@ export default async function AboutPage() {
         <h1>{t('title')}</h1>
         <p>{t('subtitle')}</p>
       </div>
-      <Team />
+      <Team3D />
+      {/* <OrganizationalChart /> */}
       <About />
       <Vision />
       <Mission />

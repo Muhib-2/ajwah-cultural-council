@@ -1,0 +1,427 @@
+/* ═══════════════════════════════════════════════════════════════
+   TEAM SECTION - PURE CONSULTING EXACT STYLE
+   Carousel on top, details below
+   ═══════════════════════════════════════════════════════════════ */
+
+.teamSection {
+  padding: 60px 0 100px;
+  background: #0a1929;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   TOP CAROUSEL - Team Members Row
+   ═══════════════════════════════════════════════════════════════ */
+
+.topCarousel {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 60px;
+  padding: 40px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navArrow {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+.navArrow:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.membersRow {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  flex: 1;
+  padding: 10px 0;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.membersRow::-webkit-scrollbar {
+  display: none;
+}
+
+/* ─── Member Cards in Carousel ───────────────────────────────── */
+.memberCard {
+  flex-shrink: 0;
+  width: 140px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 10px;
+  border-radius: 8px;
+  background: transparent;
+  border: 2px solid transparent;
+}
+
+.memberCard:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.memberCard.selected {
+  background: rgba(59, 130, 246, 0.1);
+  border-color: #3b82f6;
+}
+
+.memberPhoto {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 12px;
+  background: #1e3a47;
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.memberCard.selected .memberPhoto {
+  border-color: #3b82f6;
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+}
+
+.memberPhoto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.memberCardName {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 4px 0;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.memberCardRole {
+  font-size: 0.75rem;
+  color: #8ba3b0;
+  margin: 0;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   BOTTOM SECTION - Selected Member Details
+   ═══════════════════════════════════════════════════════════════ */
+
+.memberDetails {
+  padding: 40px 0;
+}
+
+.detailsLayout {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* ─── Large Photo (Left) ─────────────────────────────────────── */
+.largePhoto {
+  width: 100%;
+  aspect-ratio: 3/4;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #1e3a47;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.largePhoto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ─── Member Info (Right) ────────────────────────────────────── */
+.memberInfo {
+  padding: 20px 0;
+}
+
+.detailName {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 12px 0;
+  line-height: 1.2;
+}
+
+.detailRole {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #3b82f6;
+  margin: 0 0 30px 0;
+  line-height: 1.4;
+}
+
+.infoSection {
+  margin-bottom: 30px;
+}
+
+.bio {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #b8c9d3;
+  margin: 0;
+}
+
+.sectionTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #8ba3b0;
+  margin: 0 0 12px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sectionText {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+.responsibilitiesList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.responsibilitiesList li {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin-bottom: 10px;
+  padding-left: 24px;
+  position: relative;
+}
+
+.responsibilitiesList li::before {
+  content: '•';
+  color: #3b82f6;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  font-size: 1.2rem;
+}
+
+.responsibilitiesList li:last-child {
+  margin-bottom: 0;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVE DESIGN
+   ═══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 1200px) {
+  .detailsLayout {
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+  }
+  
+  .detailName {
+    font-size: 2rem;
+  }
+  
+  .detailRole {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 968px) {
+  .detailsLayout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .largePhoto {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .memberInfo {
+    text-align: center;
+  }
+  
+  .responsibilitiesList {
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .teamSection {
+    padding: 40px 0 80px;
+  }
+  
+  .container {
+    padding: 0 20px;
+  }
+  
+  .topCarousel {
+    gap: 15px;
+    margin-bottom: 40px;
+    padding: 30px 0;
+  }
+  
+  .navArrow {
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+  }
+  
+  .memberCard {
+    width: 120px;
+  }
+  
+  .memberPhoto {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .memberCardName {
+    font-size: 0.85rem;
+  }
+  
+  .memberCardRole {
+    font-size: 0.7rem;
+  }
+  
+  .memberDetails {
+    padding: 30px 0;
+  }
+  
+  .largePhoto {
+    max-width: 300px;
+  }
+  
+  .detailName {
+    font-size: 1.75rem;
+  }
+  
+  .detailRole {
+    font-size: 1.1rem;
+  }
+  
+  .bio {
+    font-size: 1rem;
+  }
+  
+  .sectionText {
+    font-size: 0.95rem;
+  }
+  
+  .responsibilitiesList li {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .teamSection {
+    padding: 30px 0 60px;
+  }
+  
+  .container {
+    padding: 0 15px;
+  }
+  
+  .topCarousel {
+    gap: 10px;
+    margin-bottom: 30px;
+    padding: 20px 0;
+  }
+  
+  .navArrow {
+    width: 36px;
+    height: 36px;
+    font-size: 1.3rem;
+  }
+  
+  .memberCard {
+    width: 100px;
+    padding: 8px;
+  }
+  
+  .memberPhoto {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 8px;
+  }
+  
+  .memberCardName {
+    font-size: 0.75rem;
+  }
+  
+  .memberCardRole {
+    font-size: 0.65rem;
+  }
+  
+  .memberDetails {
+    padding: 20px 0;
+  }
+  
+  .largePhoto {
+    max-width: 250px;
+  }
+  
+  .detailName {
+    font-size: 1.5rem;
+  }
+  
+  .detailRole {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+  
+  .infoSection {
+    margin-bottom: 24px;
+  }
+  
+  .bio {
+    font-size: 0.95rem;
+  }
+  
+  .sectionTitle {
+    font-size: 0.9rem;
+  }
+  
+  .sectionText {
+    font-size: 0.9rem;
+  }
+  
+  .responsibilitiesList li {
+    font-size: 0.9rem;
+  }
+}

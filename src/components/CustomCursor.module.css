@@ -1,0 +1,41 @@
+/* ═══════════════════════════════════════════════════════════════
+   CUSTOM CURSOR - MODERN DESIGN
+   ═══════════════════════════════════════════════════════════════ */
+
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  box-shadow: 
+    0 0 20px rgba(59, 130, 246, 0.5),
+    0 0 40px rgba(59, 130, 246, 0.3);
+}
+
+.cursorTrail {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.2) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+}
+
+/* Hide cursor on mobile */
+@media (max-width: 768px) {
+  .cursor,
+  .cursorTrail {
+    display: none;
+  }
+}
+
+/* Note: Global cursor hiding is handled in globals.css */

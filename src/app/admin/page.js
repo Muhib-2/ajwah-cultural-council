@@ -65,32 +65,98 @@ const initialContent = {
   team: {
     title_en: 'Leadership & Team',
     title_ar: 'القيادة وفريق العمل',
-    subtitle_en: 'Meet the minds behind Ajwah Cultural Council',
-    subtitle_ar: 'تعرف على العقول التي تقف خلف مجلس أجوة الثقافي',
+    subtitle_en: 'Meet the leadership of Ajwah Cultural Council',
+    subtitle_ar: 'تعرف على قيادة مجلس أجوة الثقافي',
     items: [
       {
         id: 1,
-        media_url: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=500&q=80',
-        en: { name: 'Abdullah Al-Amri', role: 'Council President' },
-        ar: { name: 'عبدالله العمري', role: 'رئيس المجلس' },
+        media_url: '/team/head-placeholder.jpg',
+        en: { 
+          name: 'Dr. Ammar Mohammed Qaid', 
+          role: 'Vice Chairman of Board of Trustees',
+          education: 'Bachelor of General Medicine and Surgery - University of Aden 2024/2025'
+        },
+        ar: { 
+          name: 'د.عمار محمد قائد', 
+          role: 'نائب رئيس مجلس الأمناء',
+          education: 'حاصل على شهادة بكلاريوس طب عام وجراحة - جامعة عدن عام ٢٠٢٤/٢٠٢٥'
+        },
       },
       {
         id: 2,
-        media_url: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80',
-        en: { name: 'Fahad Al-Zahrani', role: 'Vice President' },
-        ar: { name: 'فهد الزهراني', role: 'نائب الرئيس' },
+        media_url: '/team/member-placeholder.jpg',
+        en: { 
+          name: 'Mansour Mohammed Ali', 
+          role: 'Secretary of Board of Trustees',
+          education: 'Bachelor of Mathematics/Physics - University of Aden',
+          experience: '5 years teaching Mathematics at Loshar School, 4 years teaching Mathematics and Physics in Al-Shaib Directorate'
+        },
+        ar: { 
+          name: 'أ.منصور محمد علي', 
+          role: 'أمين السر مجلس الأمناء',
+          education: 'حاصل على شهادة بكلاريوس رياضيات/ فيزياء - جامعة عدن',
+          experience: 'عمل لتدريس مادة الرياضيات 5 سنين مدرسة لوشار، يعمل كمدرس لمادة الرياضيات والفيزياء 4 سنين في مديرية الشعيب'
+        },
       },
       {
         id: 3,
-        media_url: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80',
-        en: { name: 'Sara Al-Ghamdi', role: 'Head of Cultural Programs' },
-        ar: { name: 'سارة الغامدي', role: 'رئيسة البرامج الثقافية' },
+        media_url: '/team/member-placeholder.jpg',
+        en: { 
+          name: 'Eng. Abdullatif Qaid Rashid', 
+          role: 'Secretary of Board of Trustees',
+          education: 'Bachelor of Mechanical Engineering - University of Aden 2018',
+          experience: 'Graphic Designer at Dezani Office (2019-2021), Mechanical Engineer at Plasco Company (2021-2024), Mechanical Engineer at National Cement Company (2024-present)'
+        },
+        ar: { 
+          name: 'م.عبداللطيف قايد راشد', 
+          role: 'أمين السر مجلس الأمناء',
+          education: 'حاصل على شهادة البكالوريوس في الهندسة الميكانيكية- جامعة عدن عام ٢٠١٨م',
+          experience: 'مصمم جرافيكس - مكتب ديزاني - الضالع (٢٠١٩ - ٢٠٢١م)، مهندس ميكانيكا لدى شركة بلاسكو - تعز (٢٠٢١ - ٢٠٢٤م)، مهندس وأخصائي صيانة ميكانيكية الوطنية للاسمنت- لحج (٢٠٢٤ - حتى الآن)'
+        },
       },
       {
         id: 4,
-        media_url: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=500&q=80',
-        en: { name: 'Khalid Al-Dosari', role: 'Director of Public Relations' },
-        ar: { name: 'خالد الدوسري', role: 'مدير العلاقات العامة' },
+        media_url: '/team/member-placeholder.jpg',
+        en: { 
+          name: 'Dr. Mohammed Naji Al-Adhini', 
+          role: 'Member and Rapporteur of Board of Trustees',
+          education: 'Second Level General Medicine and Surgery - University of Aden'
+        },
+        ar: { 
+          name: 'د.محمد ناجي الاذيني', 
+          role: 'عضو ومقرر مجلس الأمناء',
+          education: 'مستوى ثاني طب عام وجراحة - جامعة عدن'
+        },
+      },
+      {
+        id: 5,
+        media_url: '/team/member-placeholder.jpg',
+        en: { 
+          name: 'Executive Director', 
+          role: 'Executive Director',
+          education: 'Bachelor of Industrial and Production Engineering - University of Aden',
+          experience: 'Field Engineer at ACTED and Public Works during 2025, Occupational Safety Supervisor at Public Works'
+        },
+        ar: { 
+          name: 'المدير التنفيذي', 
+          role: 'المدير التنفيذي',
+          education: 'حاصل على شهادة البكالوريوس- هندسة صناعية وإنتاج - جامعة عدن',
+          experience: 'عمل كمهندس ميداني لدى منظمة اكتد والأشغال العامة خلال العام ٢٠٢٥م كمشرف السلامه المهنيه لدى الأشغال العامة'
+        },
+      },
+      {
+        id: 6,
+        media_url: '/team/member-placeholder.jpg',
+        en: { 
+          name: 'Dr. Abdulrahman Ahmed Saleh', 
+          role: 'Financial Officer',
+          education: 'Bachelor of Laboratory Sciences - Community College, Anesthesia Diploma - Amin Nasher Institute for Health Sciences'
+        },
+        ar: { 
+          name: 'د.عبدالرحمن احمد صالح', 
+          role: 'المسؤول المالي',
+          education: 'حاصل شهادة بكلاريوس مختبرات - كلية المجتمع، دبلوم تخدير معهد أمين ناشر للعلوم الصحية'
+        },
       },
     ],
   },
@@ -449,6 +515,26 @@ function TeamEditor({ data, onChange }) {
               <div className={styles.viewRow}>
                 <strong>Role (AR):</strong> {item.ar.role}
               </div>
+              {item.en.education && (
+                <div className={styles.viewRow}>
+                  <strong>Education (EN):</strong> {item.en.education}
+                </div>
+              )}
+              {item.ar.education && (
+                <div className={styles.viewRow}>
+                  <strong>Education (AR):</strong> {item.ar.education}
+                </div>
+              )}
+              {item.en.experience && (
+                <div className={styles.viewRow}>
+                  <strong>Experience (EN):</strong> {item.en.experience}
+                </div>
+              )}
+              {item.ar.experience && (
+                <div className={styles.viewRow}>
+                  <strong>Experience (AR):</strong> {item.ar.experience}
+                </div>
+              )}
               {item.media_url && (
                 <div className={styles.viewRow}>
                   <strong>Profile Image:</strong>
@@ -470,12 +556,12 @@ function TeamEditor({ data, onChange }) {
                   onChange({ ...data, items });
                 }}
               />
-              {['name', 'role'].map(f => (
+              {['name', 'role', 'education', 'experience'].map(f => (
                 <BilingualField
                   key={f}
                   label={f.charAt(0).toUpperCase() + f.slice(1)}
-                  enValue={item.en[f]}
-                  arValue={item.ar[f]}
+                  enValue={item.en[f] || ''}
+                  arValue={item.ar[f] || ''}
                   onEnChange={v => {
                     const items = [...data.items];
                     items[idx] = { ...items[idx], en: { ...items[idx].en, [f]: v } };
@@ -486,6 +572,7 @@ function TeamEditor({ data, onChange }) {
                     items[idx] = { ...items[idx], ar: { ...items[idx].ar, [f]: v } };
                     onChange({ ...data, items });
                   }}
+                  multiline={f === 'education' || f === 'experience'}
                 />
               ))}
             </div>
@@ -500,8 +587,8 @@ function TeamEditor({ data, onChange }) {
             items: [...data.items, {
               id: Date.now(),
               media_url: '',
-              en: { name: '', role: '' },
-              ar: { name: '', role: '' },
+              en: { name: '', role: '', education: '', experience: '' },
+              ar: { name: '', role: '', education: '', experience: '' },
             }],
           });
         }}

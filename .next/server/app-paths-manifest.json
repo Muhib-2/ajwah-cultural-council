@@ -1,3 +1,5 @@
 {
-  "/admin/page": "app/admin/page.js"
+  "/page": "app/page.js",
+  "/[locale]/news/[id]/page": "app/[locale]/news/[id]/page.js",
+  "/[locale]/page": "app/[locale]/page.js"
 }
